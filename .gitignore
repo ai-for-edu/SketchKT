@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.DS_Store
+wandb/
+logs/
+outputs/
+data/
+datasets/
+models/
+third_party/
+*.pt
+*.bin
+*.safetensors
+*.jsonl
+*.parquet
+*.csv

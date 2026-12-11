@@ -1,0 +1,21 @@
+# Core Temporal KT & analysis dependencies
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+torch>=2.4
+torchvision>=0.19
+transformers>=4.50
+accelerate>=1.0
+datasets>=3.0
+pillow>=10.0
+opencv-python>=4.9
+tqdm>=4.66
+PyYAML>=6.0
+open-clip-torch>=2.24
+sentencepiece>=0.2
+requests>=2.31
+
+# Optional: PVKT VLM training & vLLM evaluation
+# vllm>=0.8
+# ms-swift>=3.0
